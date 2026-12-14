@@ -348,6 +348,7 @@ class ConfigurationClassParser {
 			}
 		}
 
+		//解析bean方法
 		// Process individual @Bean methods
 		Set<MethodMetadata> beanMethods = retrieveBeanMethodMetadata(sourceClass);
 		for (MethodMetadata methodMetadata : beanMethods) {
@@ -355,7 +356,7 @@ class ConfigurationClassParser {
 		}
 
 		// Process default methods on interfaces
-
+		//解析父类bean方法
 		processInterfaces(configClass, sourceClass);
 
 		// Process superclass, if any
